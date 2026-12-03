@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-theme="cyberpunk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora | Front-end</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="calculadora.css">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+</head>
+<body class="min-h-screen bg-base-200 flex flex-col items-center justify-center p-4">
+
+    <main class="card w-full max-w-sm shadow-2x1 border border-base-300 p-5 sm:p-6 bg-base-100 flex gap-3">
+
+        <div id="display" class="rounded-box bg-base-300 px-5 py-4 min-h-28 flex items-end justify-end overflow-hidden"></div>
+
+        <div id="keyboard" class="flex flex-col gap-1">
+
+            <div class="wrap grid grid-cols-4 gap-1">
+                <button class="key btn h-16 text-2x1 btn-soft btn-neutral btn-error" onclick="clearDisplay()">C</button>
+                <button class="key btn h-16 text-2x1 btn-soft btn-neutral btn-error" onclick="del()">del</button>
+                <button class="key btn h-16 text-2x1 btn-soft btn-primary" onclick="percentage()">%</button>
+                <button class="key btn h-16 text-2x1 btn-soft btn-primary op_key">/</button>
+            </div>
+            <div class="wrap grid grid-cols-4 gap-1">
+                <button class="key btn h-16 text-2x1 btn-soft btn-neutral num_key">7</button>
+                <button class="key btn h-16 text-2x1 btn-soft btn-neutral num_key">8</button>
+                <button class="key btn h-16 text-2x1 btn-soft btn-neutral num_key">9</button>
+                <button class="key btn h-16 text-2x1 btn-soft btn-primary op_key">*</button>
+            </div>
+            <div class="wrap grid grid-cols-4 gap-1">
+                <button class="key btn h-16 text-2x1 btn-soft btn-neutral num_key">4</button>
+                <button class="key btn h-16 text-2x1 btn-soft btn-neutral num_key">5</button>
+                <button class="key btn h-16 text-2x1 btn-soft btn-neutral num_key">6</button>
+                <button class="key btn h-16 text-2x1 btn-soft btn-primary op_key">+</button>
+            </div>
+            <div class="wrap grid grid-cols-4 gap-1">
+                <button class="key btn h-16 text-2x1 btn-soft btn-neutral num_key">1</button>
+                <button class="key btn h-16 text-2x1 btn-soft btn-neutral num_key">2</button>
+                <button class="key btn h-16 text-2x1 btn-soft btn-neutral num_key">3</button>
+                <button class="key btn h-16 text-2x1 btn-soft btn-primary op_key">-</button>
+            </div>
+            <div class="wrap grid grid-cols-4 gap-1">
+                <button class="key btn h-16 text-2x1 btn-soft btn-primary" onclick="switchSign()">+/-</button>
+                <button class="key btn h-16 text-2x1 btn-soft btn-neutral num_key">0</button>
+                <button class="key btn h-16 text-2x1 btn-soft btn-primary" onclick="dot()">.</button>
+                <button class="key btn h-16 text-2x1 btn-soft btn-accent" onclick="calculate()">=</button>
+            </div>
+        </div>
+
+
+    </main>
+    <p class="text-sm">Desenvolvido por <a class="text-green-800 underline" target="_blank" href="https://github.com/GustavoFerreir4">GustavoFerreir4</a></p>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
